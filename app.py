@@ -109,7 +109,7 @@ st.pyplot(fig, clear_figure=False)
 st.markdown("---")
 st.markdown(
     "<div style='text-align:center; color:gray; font-size:12px;'>"
-    "Người thực hiện: ĐIỀN HỌ VÀ TÊN | MSSV: ĐIỀN MÃ SỐ SINH VIÊN"
+    "Người thực hiện: Đinh Kiều My | MSSV: 051308012261"
     "</div>",
     unsafe_allow_html=True
 )
