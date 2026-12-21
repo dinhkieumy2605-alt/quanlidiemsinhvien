@@ -12,10 +12,10 @@ import streamlit as st
 # Dữ liệu minh họa gồm 10 sinh viên. Có thể thay bằng dữ liệu lớp thực tế.
 data = {
     "Ho_ten": [
-        "Nguyễn Minh An", "Trần Quốc Bình", "Lê Ngọc Chi",
-        "Phạm Hoàng Dũng", "Võ Thu Hà", "Đặng Mỹ Lan",
-        "Bùi Đức Minh", "Nguyễn Thành Nam", "Trần Gia Phúc",
-        "Lý Bảo Trang"
+        "Nguyễn Minh An", "Trần Thanh Bình", "Nguyễn Quốc Cường",
+        "Phạm Hoàng Dũng", "Đặng Thu Hà", "Trịnh Mỹ Nhân",
+        "Bùi Gia Linh", "Nguyễn Thành Nam", "Trần Hoàng Phúc",
+        "Nguyễn Ngọc Tiên"
     ],
     "Chuyen_can": [9.0, 8.5, 7.5, 9.5, 8.0, 7.0, 9.0, 8.0, 8.5, 10.0],
     "Giua_ky":    [8.5, 7.5, 8.0, 9.0, 7.0, 6.5, 8.5, 7.5, 8.0, 9.0],
